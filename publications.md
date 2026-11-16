@@ -15,21 +15,16 @@ permalink: /publications/
       </p>
     </header>
 
-    <section id="accepted">
-      <h2>Accepted and forthcoming</h2>
-      <ul class="publication-list">
-        <li>
-          Morelle-Hungría, E.
-          <em>La construcción de un crimen submarino: criminología azul, derecho ecológico y la protección integral de las praderas mediterráneas de <span lang="la">Posidonia oceanica</span></em>.
-          Editorial Aula Magna / McGraw-Hill Interamericana de España, 2026.
-          ISBN 979-13-88377-11-2; eBook ISBN 979-13-88377-60-0.
-        </li>
-      </ul>
-    </section>
-
     <section id="y2026">
       <h2>2026</h2>
       <ul class="publication-list">
+        <li>
+          Morelle-Hungría, E.
+          <a href="https://libros.cc/La-construccion-de-crimen-submarino.htm?isbn=9791388377112"><em>La construcción de un crimen submarino: criminología azul, derecho ecológico y la protección integral de las praderas mediterráneas de <span lang="la">Posidonia oceanica</span></em></a>.
+          Editorial Aula Magna / McGraw-Hill Interamericana de España.
+          ISBN 979-13-88377-11-2; eBook ISBN 979-13-88377-60-0.
+        </li>
+
         <li>
           Morelle-Hungría, E.
           Contaminación por plásticos y Derecho penal: reflexiones sobre las dificultades de una protección cuasi imposible.
@@ -394,18 +389,4 @@ permalink: /publications/
     </section>
   </article>
 
-  <aside class="publications-toc" aria-label="On this page">
-    <p>On this page</p>
-    <a href="#accepted">Accepted and forthcoming</a>
-    <a href="#y2026">2026</a>
-    <a href="#y2025">2025</a>
-    <a href="#y2024">2024</a>
-    <a href="#y2023">2023</a>
-    <a href="#y2022">2022</a>
-    <a href="#y2021">2021</a>
-    <a href="#y2020">2020</a>
-    <a href="#y2019">2019</a>
-    <a href="#y2018">2018</a>
-    <a href="#y2017">2017</a>
-  </aside>
-</div>
+  <aside class="publications-toc" aria-label="On
