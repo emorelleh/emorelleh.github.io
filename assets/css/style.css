@@ -1224,3 +1224,183 @@ details.media-year > summary .media-count {
   color: var(--muted);
   font-size: var(--text-small);
 }
+
+/* ----------------------------------------------------------
+   Home page additions
+   ---------------------------------------------------------- */
+
+.academic-links-label {
+  margin: 1.5rem 0 0.6rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.academic-links-label:first-of-type {
+  margin-top: 0;
+}
+
+.academic-links + .academic-links-label {
+  margin-top: 1.5rem;
+}
+
+.mobile-jump {
+  display: none;
+}
+
+.academic-reading .recent-list {
+  margin: 0 0 1.2rem;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.academic-reading .recent-list li {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding-block: 0.8rem;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.6;
+}
+
+.academic-reading .recent-list li + li {
+  margin-top: 0;
+}
+
+.recent-date {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1.9;
+  text-transform: uppercase;
+}
+
+.project-facts {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  margin: 1.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.project-facts dt,
+.project-facts dd {
+  margin: 0;
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.project-facts dt {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1.9;
+  text-transform: uppercase;
+}
+
+.project-facts dd {
+  font-size: var(--text-small);
+  line-height: 1.6;
+}
+
+.eu-funding-box {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: var(--space-lg);
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  background: var(--soft);
+}
+
+.eu-emblem {
+  width: 120px;
+  height: auto;
+}
+
+.eu-funding-box p {
+  margin: 0 0 0.5rem;
+}
+
+.eu-funding-box p:last-child {
+  margin-bottom: 0;
+}
+
+.eu-disclaimer {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.academic-reading .topic-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.5rem;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academic-reading .topic-list li {
+  margin: 0;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.academic-reading .topic-list li + li {
+  margin-top: 0;
+}
+
+@media (max-width: 1050px) {
+  .mobile-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.1rem;
+    margin: 0 0 2.25rem;
+    padding-block: 0.7rem;
+    border-block: 1px solid var(--line);
+    font-size: 0.86rem;
+  }
+
+  .mobile-jump a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .mobile-jump a:hover,
+  .mobile-jump a:focus-visible {
+    color: var(--link);
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 760px) {
+  .academic-reading .recent-list li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+
+  .project-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .project-facts dt {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .eu-funding-box {
+    grid-template-columns: 1fr;
+  }
+}
