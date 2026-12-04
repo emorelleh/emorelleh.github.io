@@ -62,7 +62,7 @@ permalink: /media/
           <strong>2023 · UC3M, Prosecuting Ecocide Conference.</strong>
           Environmental crimes, human rights and transitional justice:
           <a href="https://media.uc3m.es/video/656d899e9b2ac020346cd5b0" target="_blank" rel="noopener noreferrer">
-            Panel 3
+            Panel 4
           </a>.
         </li>
 
@@ -81,6 +81,21 @@ permalink: /media/
       <h3>2026</h3>
 
       <ul class="media-list">
+        <li>
+          <strong>Más de Uno Ibiza y Formentera · Onda Cero · 26 Nov.</strong>
+          <a href="https://www.ondacero.es/embed/mas-uno-ibiza-formentera-26112026/audio/2/2026/11/26/6b082b2fa937fc43819113b5" target="_blank" rel="noopener noreferrer">
+            Entrevista sobre el incidente del buque Med Emre
+          </a>
+          <em>(from 14:00)</em>.
+        </li>
+
+        <li>
+          <strong>Informatiu Matí · IB3 Ràdio · 26 Nov.</strong>
+          <a href="https://totib3.org/radio/informatiumati/e20261126070002/2880" target="_blank" rel="noopener noreferrer">
+            Incidente del buque Med Emre
+          </a>.
+        </li>
+
         <li>
           <strong>Nautilus · IB3 Ràdio.</strong>
           <a href="https://totib3.org/radio/nautilus/e20260725210404/1244" target="_blank" rel="noopener noreferrer">
@@ -226,12 +241,47 @@ permalink: /media/
       </ul>
     </section>
 
+    <section id="video-social">
+      <h2>Video and social media</h2>
+
+      <h3>2026</h3>
+
+      <ul class="media-list">
+        <li>
+          <strong>YouTube · 26 Nov.</strong>
+          <a href="https://youtu.be/D9D3dBnqcTU?t=249" target="_blank" rel="noopener noreferrer">
+            [Título del vídeo o medio] · Incidente del buque Med Emre
+          </a>
+          <em>(from 4:09)</em>.
+        </li>
+
+        <li>
+          <strong>X (@mediodiarne) · Nov.</strong>
+          <a href="https://x.com/mediodiarne/status/2125915363976343636" target="_blank" rel="noopener noreferrer">
+            [Descripción de la publicación] · Incidente del buque Med Emre
+          </a>.
+        </li>
+      </ul>
+    </section>
+
     <section id="press">
       <h2>Press and written media</h2>
 
       <h3>2026</h3>
 
       <ul class="media-list">
+        <li>
+          <a href="https://www.lefigaro.fr/sciences/le-site-du-chavirage-au-large-d-ibiza-un-ecosysteme-remarquable-classe-au-patrimoine-mondial-de-l-unesco-20261126" target="_blank" rel="noopener noreferrer">
+            Le site du chavirage au large d'Ibiza : un écosystème remarquable classé au patrimoine mondial de l'Unesco
+          </a> · <em>Le Figaro</em> · 26 November.
+        </li>
+
+        <li>
+          <a href="https://okdiario.com/okgreen/cetaceos-tortugas-pardela-balear-especies-riesgo-si-med-emre-vierte-gasoleo-mar-21276661" target="_blank" rel="noopener noreferrer">
+            Cetáceos, tortugas y pardela balear: especies en riesgo si el Med Emre vierte gasóleo al mar
+          </a> · <em>OKDIARIO (OKGREEN)</em> · 26 November.
+        </li>
+
         <li>
           <a href="https://www.elperiodicomediterraneo.com/opinion/2026/07/12/derecho-penal-moja-posidonia-frontera-132366206.amp.html" target="_blank" rel="noopener noreferrer">
             Cuando el derecho penal se moja: la <em>Posidonia</em> como frontera
@@ -648,6 +698,7 @@ permalink: /media/
       <a href="#knowledge-transfer">Knowledge transfer</a>
       <a href="#academic-events">Academic events</a>
       <a href="#radio-tv">Radio, television, and podcasts</a>
+      <a href="#video-social">Video and social media</a>
       <a href="#press">Press and written media</a>
       <a href="#related-pages">Related pages</a>
       <a href="#contact">Contact</a>
