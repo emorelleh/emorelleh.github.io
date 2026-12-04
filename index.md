@@ -33,10 +33,12 @@ description: "Environmental criminal law, green and blue criminology, marine har
       12071 Castelló, Spain
     </address>
 
+    <p class="academic-links-label">Research profiles</p>
+
     <div class="academic-links">
       <a href="mailto:esteban.morelle@uji.es">Email</a>
       <a href="https://orcid.org/0000-0001-5149-1792">ORCID</a>
-      <a href="https://scholar.google.com/citations?user=SXUl9Y0AAAAJ&hl=en">
+      <a href="https://scholar.google.com/citations?user=SXUl9Y0AAAAJ&amp;hl=en">
         Google Scholar
       </a>
       <a href="https://www.webofscience.com/wos/author/record/W-2902-2019">
@@ -51,7 +53,13 @@ description: "Environmental criminal law, green and blue criminology, marine har
       <a href="https://portalcientific.uji.es/investigadores/1327563/detalle">
         UJI scientific portal
       </a>
+    </div>
+
+    <p class="academic-links-label">On this site</p>
+
+    <div class="academic-links">
       <a href="{{ '/media/' | relative_url }}">Media</a>
+      <a href="{{ '/outreach/' | relative_url }}">Outreach</a>
       <a href="https://emorellehungria.com">Personal website</a>
     </div>
   </aside>
@@ -59,6 +67,60 @@ description: "Environmental criminal law, green and blue criminology, marine har
   <div class="academic-main">
 
     <article class="academic-reading">
+
+      <nav class="mobile-jump" aria-label="Page sections">
+        <a href="#recent">Recent</a>
+        <a href="#biography">Biography</a>
+        <a href="#jean-monnet-chair">Jean Monnet Chair</a>
+        <a href="#research-interests">Research</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#selected-publications">Publications</a>
+        <a href="#affiliations">Affiliations</a>
+      </nav>
+
+      <section id="recent">
+        <h2>Recent activity</h2>
+
+        <ul class="recent-list">
+          <li>
+            <span class="recent-date">26 Nov 2026</span>
+            <span>
+              Media coverage of the Med Emre incident on IB3 Ràdio, Onda Cero,
+              OKDIARIO, and Le Figaro. See the
+              <a href="{{ '/media/' | relative_url }}">Media</a> page.
+            </span>
+          </li>
+
+          <li>
+            <span class="recent-date">1 Oct 2026</span>
+            <span>
+              Start of the Jean Monnet Chair
+              <a href="#jean-monnet-chair">BLUECRIME-GOV</a>.
+            </span>
+          </li>
+
+          <li>
+            <span class="recent-date">30 Sep 2026</span>
+            <span>
+              <a href="https://doi.org/10.5204/ijcjsd.4544">
+                Killing the Antarctic Krill: Assessing State–Corporate
+                Environmental Crime in the Southern Ocean
+              </a>,
+              <em>International Journal for Crime, Justice and Social Democracy</em>.
+            </span>
+          </li>
+
+          <li>
+            <span class="recent-date">17 Jul 2026</span>
+            <span>
+              <a href="https://doi.org/10.1007/s10612-026-09904-0">
+                Bluewashing and the illusion of sustainability in the cruise industry
+              </a>,
+              <em>Critical Criminology</em>.
+            </span>
+          </li>
+        </ul>
+      </section>
 
       <section id="biography">
         <h2>Biography</h2>
@@ -100,6 +162,16 @@ description: "Environmental criminal law, green and blue criminology, marine har
           <a href="{{ '/media/' | relative_url }}">Media</a> and
           <a href="{{ '/outreach/' | relative_url }}">Outreach</a> sections.
         </p>
+
+        <ul class="topic-list" aria-label="Research keywords">
+          <li>Green criminology</li>
+          <li>Blue criminology</li>
+          <li>Environmental criminal law</li>
+          <li>Earth System Law</li>
+          <li>Ecological law</li>
+          <li>Social ecology</li>
+          <li>Ocean governance</li>
+        </ul>
       </section>
 
       <section id="jean-monnet-chair">
@@ -120,10 +192,22 @@ description: "Environmental criminal law, green and blue criminology, marine har
           ocean governance.
         </p>
 
-        <p>
-          The project runs from 1 October 2026 to 30 September 2029 under
-          Grant Agreement No. 101319975.
-        </p>
+        <dl class="project-facts">
+          <dt>Programme</dt>
+          <dd>Erasmus+ Jean Monnet Actions</dd>
+
+          <dt>Action</dt>
+          <dd>Jean Monnet Chair</dd>
+
+          <dt>Host institution</dt>
+          <dd>Universitat Jaume I</dd>
+
+          <dt>Duration</dt>
+          <dd>1 October 2026 – 30 September 2029</dd>
+
+          <dt>Grant Agreement</dt>
+          <dd>No. 101319975</dd>
+        </dl>
 
         <p>
           BLUECRIME-GOV now has a dedicated website at Universitat Jaume I.
@@ -308,7 +392,7 @@ description: "Environmental criminal law, green and blue criminology, marine har
             full list of publications
           </a>,
           my
-          <a href="https://scholar.google.com/citations?user=SXUl9Y0AAAAJ&hl=en">
+          <a href="https://scholar.google.com/citations?user=SXUl9Y0AAAAJ&amp;hl=en">
             Google Scholar profile
           </a>,
           my
@@ -395,6 +479,7 @@ description: "Environmental criminal law, green and blue criminology, marine har
     <aside class="academic-toc" aria-label="On this page">
       <p>On this page</p>
 
+      <a href="#recent">Recent activity</a>
       <a href="#biography">Biography</a>
       <a href="#jean-monnet-chair">Jean Monnet Chair</a>
       <a href="#research-interests">Research interests</a>
@@ -405,4 +490,3 @@ description: "Environmental criminal law, green and blue criminology, marine har
 
   </div>
 </div>
-```
