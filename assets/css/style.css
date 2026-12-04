@@ -1090,3 +1090,137 @@ img {
 .academic-reading .reference-list li {
   line-height: 1.7;
 }
+/* ----------------------------------------------------------
+   Media page
+   ---------------------------------------------------------- */
+
+.media-featured {
+  margin: 0 0 var(--space-xl);
+  padding: 1.25rem 1.5rem;
+  border-left: 3px solid var(--link);
+  background: var(--soft);
+}
+
+.media-kicker {
+  margin: 0 0 0.35rem !important;
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.media-featured h2 {
+  margin: 0 0 0.6rem;
+  font-size: var(--text-section);
+}
+
+.media-featured p {
+  margin-bottom: 0.9rem;
+}
+
+.media-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.media-chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--link);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.media-chips a:hover,
+.media-chips a:focus-visible {
+  border-color: var(--link);
+  color: var(--link-hover);
+}
+
+.media-filter-wrap {
+  margin: 0 0 var(--space-xl);
+}
+
+.media-filter {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.92rem;
+}
+
+.media-filter:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.media-list {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.media-list li {
+  padding-block: 0.8rem;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.6;
+}
+
+.media-list a {
+  text-decoration-color: var(--line-strong);
+}
+
+.media-list a:hover,
+.media-list a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+details.media-year {
+  margin-top: 1.5rem;
+}
+
+details.media-year > summary {
+  margin-bottom: 0.65rem;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: var(--text-subtitle);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+details.media-year > summary:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}
+
+details.media-year > summary .media-count {
+  margin-left: 0.5rem;
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: normal;
+  font-weight: 400;
+}
+
+.media-empty {
+  color: var(--muted);
+  font-size: var(--text-small);
+}
