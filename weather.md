@@ -13,18 +13,41 @@ permalink: /weather/
       <h1>Weather station</h1>
 
       <p>
-        Live data from the station installed at the Club Náutico de Santa
-        Eulalia by the
+        Weather station installed at the Club Náutico de Santa Eulalia
+        (Santa Eulària des Riu, Ibiza) by the
         <a href="https://bluegovlab.uji.es/">Blue Governance Laboratory (BlueGovLab)</a>
         of Universitat Jaume I and the
         <a href="https://aulacriminalidadazul.uji.es/">Aula IbizaPreservation de Criminalidad Azul</a>.
       </p>
+
+      <p>
+        The panel below shows the data recorded by the station in real time,
+        including current conditions and recent records from its sensors.
+        The readings update automatically.
+      </p>
     </header>
 
-    <section id="now">
+    <section id="live-data">
+      <h2>Live data</h2>
+
+      <iframe
+        class="weather-frame"
+        src="https://www.ecowitt.net/home/share?authorize=720GPX"
+        title="Live weather data, Club Náutico de Santa Eulalia"
+        loading="lazy">
+      </iframe>
+
+      <div class="weather-actions">
+        <a href="https://www.ecowitt.net/home/share?authorize=720GPX" target="_blank" rel="noopener noreferrer">
+          Open the data in a new tab
+        </a>
+      </div>
+    </section>
+
+    <section id="now" data-wx hidden>
       <h2>Current conditions</h2>
 
-      <p id="wx-status" class="wx-status" aria-live="polite">Loading data…</p>
+      <p id="wx-status" class="wx-status" aria-live="polite"></p>
 
       <div id="wx-tiles" class="wx-grid"></div>
 
@@ -49,7 +72,7 @@ permalink: /weather/
       </div>
     </section>
 
-    <section id="last-24h">
+    <section id="last-24h" data-wx hidden>
       <h2>Last 24 hours</h2>
 
       <div class="wx-chart">
@@ -68,46 +91,16 @@ permalink: /weather/
       </div>
     </section>
 
-    <section id="ecowitt">
-      <h2>Ecowitt dashboard</h2>
-
-      <p>
-        The station publishes its full public dashboard on Ecowitt.
-      </p>
-
-      <div class="weather-actions">
-        <a href="https://www.ecowitt.net/home/share?authorize=720GPX" target="_blank" rel="noopener noreferrer">
-          Open the station on Ecowitt
-        </a>
-      </div>
-
-      <details class="wx-embed">
-        <summary>Show the Ecowitt dashboard on this page</summary>
-        <iframe
-          class="weather-frame"
-          src="https://www.ecowitt.net/home/share?authorize=720GPX"
-          title="Ecowitt dashboard, Club Náutico de Santa Eulalia"
-          loading="lazy">
-        </iframe>
-      </details>
-
-      <pre id="wx-debug" class="wx-debug" hidden></pre>
-    </section>
-
-    <section id="about-station">
-      <h2>About the station</h2>
-
-      <p>
-        The station is located at the Club Náutico de Santa Eulalia
-        (Santa Eulària des Riu, Ibiza). It was installed by BlueGovLab and the
-        Aula IbizaPreservation de Criminalidad Azul.
-      </p>
+    <section id="about-data">
+      <h2>About the data</h2>
 
       <p>
         The readings are provided for research and public information purposes
         and do not replace the forecasts or warnings of the official
         meteorological service.
       </p>
+
+      <pre id="wx-debug" class="wx-debug" hidden></pre>
     </section>
 
   </article>
@@ -116,10 +109,8 @@ permalink: /weather/
     <p>On this page</p>
 
     <nav aria-label="Weather page sections">
-      <a href="#now">Current conditions</a>
-      <a href="#last-24h">Last 24 hours</a>
-      <a href="#ecowitt">Ecowitt dashboard</a>
-      <a href="#about-station">About the station</a>
+      <a href="#live-data">Live data</a>
+      <a href="#about-data">About the data</a>
     </nav>
   </aside>
 
