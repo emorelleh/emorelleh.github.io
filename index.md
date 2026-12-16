@@ -59,6 +59,7 @@ description: "Environmental criminal law, green and blue criminology, marine har
 
     <div class="academic-links">
       <a href="{{ '/media/' | relative_url }}">Media</a>
+      <a href="{{ '/weather/' | relative_url }}">Weather station</a>
       <a href="{{ '/outreach/' | relative_url }}">Outreach</a>
       <a href="https://emorellehungria.com">Personal website</a>
     </div>
