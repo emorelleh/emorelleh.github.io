@@ -141,9 +141,9 @@
       const json = await res.json();
       dump(label, json);
       render(json);
-    } catch (e) {
-      if (label === 'live') $('wx-status').textContent = 'Live data is temporarily unavailable. Use the Ecowitt link below.';
-    }
+      document.querySelectorAll('[data-wx]').forEach(function (el) { el.hidden = false; });
+    } catch (e) {}
+  }
   }
 
   load('/live', renderLive, 'live');
