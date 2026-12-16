@@ -1404,3 +1404,178 @@ details.media-year > summary .media-count {
     grid-template-columns: 1fr;
   }
 }
+/* ----------------------------------------------------------
+   Weather station page
+   ---------------------------------------------------------- */
+
+.weather-actions {
+  margin: 0 0 1.25rem;
+}
+
+.weather-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  color: var(--link);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.weather-actions a:hover,
+.weather-actions a:focus-visible {
+  border-color: var(--link);
+  color: var(--link-hover);
+}
+
+.weather-frame {
+  display: block;
+  width: 100%;
+  height: 760px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+}
+
+.wx-status {
+  margin: 0 0 1.25rem !important;
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+.wx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.wx-tile {
+  padding: 0.9rem 1rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.wx-label {
+  margin: 0 0 0.25rem !important;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.wx-value {
+  margin: 0 !important;
+  color: var(--ink);
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.wx-sub {
+  margin: 0.2rem 0 0 !important;
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+.wx-wind {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--soft);
+}
+
+.wx-wind[hidden] {
+  display: none;
+}
+
+.wx-ring {
+  fill: var(--paper);
+  stroke: var(--line-strong);
+  stroke-width: 1.5;
+}
+
+.wx-cardinal {
+  fill: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.wx-arrow {
+  fill: var(--link);
+}
+
+#wx-needle {
+  transition: transform 600ms ease;
+}
+
+.wx-chart {
+  margin-bottom: 1.75rem;
+  color: var(--link);
+}
+
+.wx-chart[hidden] {
+  display: none;
+}
+
+.wx-spark {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--line);
+}
+
+.wx-embed {
+  margin-top: 1.5rem;
+}
+
+.wx-embed summary {
+  cursor: pointer;
+  color: var(--link);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.wx-embed .weather-frame {
+  margin-top: 1rem;
+}
+
+.wx-debug {
+  max-height: 320px;
+  overflow: auto;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 760px) {
+  .weather-frame {
+    height: 620px;
+  }
+
+  .wx-wind {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .wx-wind svg {
+    width: 130px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #wx-needle {
+    transition: none;
+  }
+}
