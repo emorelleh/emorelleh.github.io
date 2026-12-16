@@ -1434,7 +1434,7 @@ details.media-year > summary .media-count {
 .weather-frame {
   display: block;
   width: 100%;
-  height: 760px;
+  height: 900px;
   border: 1px solid var(--line);
   background: var(--soft);
 }
@@ -1561,7 +1561,7 @@ details.media-year > summary .media-count {
 
 @media (max-width: 760px) {
   .weather-frame {
-    height: 620px;
+    height: 760px;
   }
 
   .wx-wind {
